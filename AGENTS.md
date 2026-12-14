@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep the shipped frontend in the repository-root `src/` app (TanStack Start); isolate the future Express service and MySQL documentation under root `backend/` and `mysql/` folders because this workspace deploys only its root app.
