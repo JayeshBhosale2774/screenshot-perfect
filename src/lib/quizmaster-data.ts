@@ -53,6 +53,8 @@ export const DEMO_QUIZ_RECORDS: QuizRecord[] = [
   { id: "computer-organization", title: "Computer Organization", subject: "COA", questionCount: 20, durationMinutes: 30, totalMarks: 20, availability: "upcoming", availabilityLabel: "Opens on 15 Jan" },
 ];
 
+export const quizRecords = DEMO_QUIZ_RECORDS;
+
 export const DEMO_ATTEMPTS: QuizAttemptRecord[] = [
   { id: "attempt-web-development", quizTitle: "Web Development Basics", attemptedAt: "Dec 12, 2026", score: 41, totalMarks: 50, percentage: 82, resultStatus: "Passed" },
   { id: "attempt-operating-systems", quizTitle: "Operating System Quiz", attemptedAt: "Dec 10, 2026", score: 19, totalMarks: 25, percentage: 76, resultStatus: "Passed" },
