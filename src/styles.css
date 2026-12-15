@@ -175,7 +175,7 @@
 .qm-nav { display: grid; gap: 7px; margin-top: 55px; }
 .qm-nav-link { display: flex; min-height: 52px; align-items: center; gap: 14px; padding: 0 17px; border-radius: 12px; color: oklch(0.9 0.018 285); font-size: 15px; font-weight: 560; text-decoration: none; transition: background 150ms ease, color 150ms ease; }
 .qm-nav-link:hover { background: oklch(0.31 0.07 286); color: white; }
-.qm-nav-link-active { background: linear-gradient(110deg, var(--qm-purple), var(--qm-purple-deep)); color: white; box-shadow: 0 8px 18px oklch(0.13 0.055 285 / 20%); }
+.qm-nav-link-active, .qm-nav-link-active:hover { background: linear-gradient(110deg, var(--qm-purple), var(--qm-purple-deep)); color: white; box-shadow: 0 8px 18px oklch(0.13 0.055 285 / 20%); }
 .qm-nav-link svg { width: 21px; height: 21px; flex: 0 0 auto; stroke-width: 2.2; }
 .qm-sidebar-foot { margin-top: auto; padding: 16px 16px 2px; color: oklch(0.72 0.025 285); font-size: 11px; line-height: 1.5; }
 .qm-main { min-height: 100vh; margin-left: var(--qm-sidebar-width); }
@@ -272,6 +272,31 @@
 .qm-auth-switch { margin: 18px 0 0; color: var(--muted-foreground); font-size: 13px; text-align: center; }
 .qm-auth-switch a { color: var(--qm-purple-deep); font-weight: 650; text-decoration: none; }
 .qm-mobile-backdrop { display: none; }
+.qm-nav-button { width: 100%; border: 0; background: transparent; text-align: left; font: inherit; cursor: pointer; }
+.qm-select-wrap { position: relative; min-width: 0; }
+.qm-select-wrap > svg { position: absolute; top: 50%; left: 14px; z-index: 1; width: 19px; height: 19px; transform: translateY(-50%); color: var(--qm-purple); pointer-events: none; }
+.qm-select-wrap .qm-select { padding-left: 43px; }
+.qm-inline-notice { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid oklch(0.83 0.1 78); background: oklch(0.97 0.035 77); padding: 11px 28px; color: oklch(0.38 0.08 70); font-size: 13px; }
+.qm-inline-notice button { border: 0; background: transparent; color: inherit; font-size: 20px; cursor: pointer; }
+.qm-quiz-preview-list { display: grid; margin: 0; padding: 0; list-style: none; }
+.qm-quiz-preview { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; border-bottom: 1px solid oklch(0.92 0.02 291); padding: 12px 0; }
+.qm-quiz-preview:last-child { border-bottom: 0; }
+.qm-quiz-preview-icon { display: grid; width: 54px; height: 54px; place-items: center; border-radius: 12px; background: var(--qm-lavender); color: var(--qm-purple); }
+.qm-quiz-preview-icon svg { width: 27px; height: 27px; }
+.qm-quiz-preview-copy { display: grid; min-width: 0; gap: 6px; color: var(--qm-navy); }
+.qm-quiz-preview-copy strong { overflow: hidden; font-size: 14px; text-overflow: ellipsis; white-space: nowrap; }
+.qm-quiz-preview-copy small { color: var(--muted-foreground); font-size: 12px; }
+.qm-profile-placeholder { display: flex; align-items: center; gap: 16px; border-bottom: 1px solid oklch(0.92 0.02 291); padding-bottom: 20px; }
+.qm-profile-large { display: grid; width: 66px; height: 66px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: var(--qm-lavender); color: var(--qm-purple); }
+.qm-profile-large svg { width: 34px; height: 34px; }
+.qm-profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 20px 0 0; }
+.qm-profile-field { display: grid; gap: 7px; border-radius: 11px; background: var(--qm-lavender-soft); padding: 14px; }
+.qm-profile-field dt { color: var(--muted-foreground); font-size: 12px; }
+.qm-profile-field dd { margin: 0; color: var(--qm-navy); font-size: 14px; font-weight: 650; }
+.qm-center-action { display: flex; justify-content: center; margin: 0 0 8px; }
+.qm-auth-form { display: grid; gap: 16px; }
+.qm-auth-submit { width: 100%; min-height: 46px; }
+.qm-teacher-grid .qm-button { justify-self: start; }
 @media (max-width: 1120px) {
   .qm-stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .qm-filter-row { grid-template-columns: minmax(200px, 1fr) 1fr; }
@@ -310,4 +335,6 @@
   .qm-form-grid { grid-template-columns: 1fr; }
   .qm-field-full { grid-column: auto; }
   .qm-page-intro { align-items: flex-start; flex-direction: column; }
+  .qm-profile-grid { grid-template-columns: 1fr; }
+  .qm-inline-notice { padding: 10px 17px; }
 }

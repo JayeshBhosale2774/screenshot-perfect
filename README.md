@@ -1,29 +1,43 @@
-# Welcome to your Lovable project
+# QuizMaster
 
-This project was built with [Lovable](https://lovable.dev).
+QuizMaster is a student and teacher workspace for online quizzes. The student screens follow the supplied dashboard and available-quizzes references. All data-driven areas start empty; no sample people, quizzes, questions, results, or scores are included.
 
-## Build with Lovable
+## Project areas
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- `src/` — shipped TanStack Start + React + TypeScript frontend.
+- `backend/` — separate Express API scaffold. It has a health endpoint; data, authentication, and write endpoints explicitly report that they are not configured.
+- `mysql/` — documentation placeholders for a future, manually configured MySQL schema, migrations, and seed files. No schema is applied and no MySQL connection is made.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+The root frontend deployment does not install or run the separate backend service.
 
-## Development
+## Run the frontend
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requires Bun.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
 ```
 
-## Built with
+Run the frontend checks with:
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```sh
+bun run test
+bun run build
+```
+
+## Run the separate API scaffold
+
+Requires Node.js 20 or newer and npm.
+
+```sh
+cd backend
+npm install
+PORT=4000 npm run dev
+```
+
+No local secret file is needed to run the scaffold. `GET /api/health` reports service status; the other endpoint families return `503` until authentication and real data storage are configured. They never return fabricated records.
+
+## Future data integration
+
+The owner will configure MySQL manually. Store reviewed SQL in the corresponding `mysql/` folders and provide the intended schema and connection configuration before enabling backend reads or writes. Do not commit credentials, automatically create tables, or seed records.

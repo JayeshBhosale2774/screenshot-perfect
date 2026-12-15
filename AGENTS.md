@@ -30,3 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 Keep the shipped frontend in the repository-root `src/` app (TanStack Start); isolate the future Express service and MySQL documentation under root `backend/` and `mysql/` folders because this workspace deploys only its root app.
+
+Keep QuizMaster page compositions in `src/components/quizmaster/`, client-safe quiz types and filtering in `src/lib/quizmaster-data.ts`, and page metadata in `src/lib/quizmaster-seo.ts` so routes remain small and the future data source can be swapped without inventing seed records.

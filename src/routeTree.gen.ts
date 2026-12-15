@@ -10,33 +10,206 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AttemptsRouteImport } from './routes/attempts'
+import { Route as LeaderboardRouteImport } from './routes/leaderboard'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as ProfileRouteImport } from './routes/profile'
+import { Route as QuizzesRouteImport } from './routes/quizzes'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as QuizQuizIdRouteImport } from './routes/quiz.$quizId'
+import { Route as TeacherIndexRouteImport } from './routes/teacher/index'
+import { Route as TeacherCreateQuizRouteImport } from './routes/teacher.create-quiz'
+import { Route as TeacherQuestionsRouteImport } from './routes/teacher.questions'
+import { Route as TeacherQuizzesRouteImport } from './routes/teacher.quizzes'
+import { Route as TeacherResultsRouteImport } from './routes/teacher.results'
+import { Route as TeacherUploadRouteImport } from './routes/teacher.upload'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AttemptsRoute = AttemptsRouteImport.update({
+  id: '/attempts',
+  path: '/attempts',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LeaderboardRoute = LeaderboardRouteImport.update({
+  id: '/leaderboard',
+  path: '/leaderboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProfileRoute = ProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuizzesRoute = QuizzesRouteImport.update({
+  id: '/quizzes',
+  path: '/quizzes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuizQuizIdRoute = QuizQuizIdRouteImport.update({
+  id: '/quiz/$quizId',
+  path: '/quiz/$quizId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TeacherIndexRoute = TeacherIndexRouteImport.update({
+  id: '/teacher/',
+  path: '/teacher/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TeacherCreateQuizRoute = TeacherCreateQuizRouteImport.update({
+  id: '/teacher/create-quiz',
+  path: '/teacher/create-quiz',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TeacherQuestionsRoute = TeacherQuestionsRouteImport.update({
+  id: '/teacher/questions',
+  path: '/teacher/questions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TeacherQuizzesRoute = TeacherQuizzesRouteImport.update({
+  id: '/teacher/quizzes',
+  path: '/teacher/quizzes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TeacherResultsRoute = TeacherResultsRouteImport.update({
+  id: '/teacher/results',
+  path: '/teacher/results',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TeacherUploadRoute = TeacherUploadRouteImport.update({
+  id: '/teacher/upload',
+  path: '/teacher/upload',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/attempts': typeof AttemptsRoute
+  '/leaderboard': typeof LeaderboardRoute
+  '/login': typeof LoginRoute
+  '/profile': typeof ProfileRoute
+  '/quizzes': typeof QuizzesRoute
+  '/register': typeof RegisterRoute
+  '/quiz/$quizId': typeof QuizQuizIdRoute
+  '/teacher/create-quiz': typeof TeacherCreateQuizRoute
+  '/teacher/questions': typeof TeacherQuestionsRoute
+  '/teacher/quizzes': typeof TeacherQuizzesRoute
+  '/teacher/results': typeof TeacherResultsRoute
+  '/teacher/upload': typeof TeacherUploadRoute
+  '/teacher/': typeof TeacherIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/attempts': typeof AttemptsRoute
+  '/leaderboard': typeof LeaderboardRoute
+  '/login': typeof LoginRoute
+  '/profile': typeof ProfileRoute
+  '/quizzes': typeof QuizzesRoute
+  '/register': typeof RegisterRoute
+  '/quiz/$quizId': typeof QuizQuizIdRoute
+  '/teacher/create-quiz': typeof TeacherCreateQuizRoute
+  '/teacher/questions': typeof TeacherQuestionsRoute
+  '/teacher/quizzes': typeof TeacherQuizzesRoute
+  '/teacher/results': typeof TeacherResultsRoute
+  '/teacher/upload': typeof TeacherUploadRoute
+  '/teacher': typeof TeacherIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/attempts': typeof AttemptsRoute
+  '/leaderboard': typeof LeaderboardRoute
+  '/login': typeof LoginRoute
+  '/profile': typeof ProfileRoute
+  '/quizzes': typeof QuizzesRoute
+  '/register': typeof RegisterRoute
+  '/quiz/$quizId': typeof QuizQuizIdRoute
+  '/teacher/create-quiz': typeof TeacherCreateQuizRoute
+  '/teacher/questions': typeof TeacherQuestionsRoute
+  '/teacher/quizzes': typeof TeacherQuizzesRoute
+  '/teacher/results': typeof TeacherResultsRoute
+  '/teacher/upload': typeof TeacherUploadRoute
+  '/teacher/': typeof TeacherIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/attempts'
+    | '/leaderboard'
+    | '/login'
+    | '/profile'
+    | '/quizzes'
+    | '/register'
+    | '/quiz/$quizId'
+    | '/teacher/create-quiz'
+    | '/teacher/questions'
+    | '/teacher/quizzes'
+    | '/teacher/results'
+    | '/teacher/upload'
+    | '/teacher/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/attempts'
+    | '/leaderboard'
+    | '/login'
+    | '/profile'
+    | '/quizzes'
+    | '/register'
+    | '/quiz/$quizId'
+    | '/teacher/create-quiz'
+    | '/teacher/questions'
+    | '/teacher/quizzes'
+    | '/teacher/results'
+    | '/teacher/upload'
+    | '/teacher'
+  id:
+    | '__root__'
+    | '/'
+    | '/attempts'
+    | '/leaderboard'
+    | '/login'
+    | '/profile'
+    | '/quizzes'
+    | '/register'
+    | '/quiz/$quizId'
+    | '/teacher/create-quiz'
+    | '/teacher/questions'
+    | '/teacher/quizzes'
+    | '/teacher/results'
+    | '/teacher/upload'
+    | '/teacher/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AttemptsRoute: typeof AttemptsRoute
+  LeaderboardRoute: typeof LeaderboardRoute
+  LoginRoute: typeof LoginRoute
+  ProfileRoute: typeof ProfileRoute
+  QuizzesRoute: typeof QuizzesRoute
+  RegisterRoute: typeof RegisterRoute
+  QuizQuizIdRoute: typeof QuizQuizIdRoute
+  TeacherCreateQuizRoute: typeof TeacherCreateQuizRoute
+  TeacherQuestionsRoute: typeof TeacherQuestionsRoute
+  TeacherQuizzesRoute: typeof TeacherQuizzesRoute
+  TeacherResultsRoute: typeof TeacherResultsRoute
+  TeacherUploadRoute: typeof TeacherUploadRoute
+  TeacherIndexRoute: typeof TeacherIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +221,115 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/attempts': {
+      id: '/attempts'
+      path: '/attempts'
+      fullPath: '/attempts'
+      preLoaderRoute: typeof AttemptsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/leaderboard': {
+      id: '/leaderboard'
+      path: '/leaderboard'
+      fullPath: '/leaderboard'
+      preLoaderRoute: typeof LeaderboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/profile': {
+      id: '/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof ProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quizzes': {
+      id: '/quizzes'
+      path: '/quizzes'
+      fullPath: '/quizzes'
+      preLoaderRoute: typeof QuizzesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quiz/$quizId': {
+      id: '/quiz/$quizId'
+      path: '/quiz/$quizId'
+      fullPath: '/quiz/$quizId'
+      preLoaderRoute: typeof QuizQuizIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/teacher/': {
+      id: '/teacher/'
+      path: '/teacher'
+      fullPath: '/teacher/'
+      preLoaderRoute: typeof TeacherIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/teacher/create-quiz': {
+      id: '/teacher/create-quiz'
+      path: '/teacher/create-quiz'
+      fullPath: '/teacher/create-quiz'
+      preLoaderRoute: typeof TeacherCreateQuizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/teacher/questions': {
+      id: '/teacher/questions'
+      path: '/teacher/questions'
+      fullPath: '/teacher/questions'
+      preLoaderRoute: typeof TeacherQuestionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/teacher/quizzes': {
+      id: '/teacher/quizzes'
+      path: '/teacher/quizzes'
+      fullPath: '/teacher/quizzes'
+      preLoaderRoute: typeof TeacherQuizzesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/teacher/results': {
+      id: '/teacher/results'
+      path: '/teacher/results'
+      fullPath: '/teacher/results'
+      preLoaderRoute: typeof TeacherResultsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/teacher/upload': {
+      id: '/teacher/upload'
+      path: '/teacher/upload'
+      fullPath: '/teacher/upload'
+      preLoaderRoute: typeof TeacherUploadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AttemptsRoute: AttemptsRoute,
+  LeaderboardRoute: LeaderboardRoute,
+  LoginRoute: LoginRoute,
+  ProfileRoute: ProfileRoute,
+  QuizzesRoute: QuizzesRoute,
+  RegisterRoute: RegisterRoute,
+  QuizQuizIdRoute: QuizQuizIdRoute,
+  TeacherCreateQuizRoute: TeacherCreateQuizRoute,
+  TeacherQuestionsRoute: TeacherQuestionsRoute,
+  TeacherQuizzesRoute: TeacherQuizzesRoute,
+  TeacherResultsRoute: TeacherResultsRoute,
+  TeacherUploadRoute: TeacherUploadRoute,
+  TeacherIndexRoute: TeacherIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
